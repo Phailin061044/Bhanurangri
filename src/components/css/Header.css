@@ -1,0 +1,115 @@
+.header {
+  background-color: #ffffff;
+  padding: 8px 0;
+  max-width: 1540px;
+  margin: auto;
+}
+
+.header-container {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  margin: 0 auto;
+  padding: 0 20px; /* เพิ่ม padding ซ้ายขวาเผื่อขอบ */
+  max-width: 1440px; /* ความกว้างสูงสุด */
+  width: 100%;       /* ให้ยืดหยุ่นตามขนาดจอ */
+  height: 65px;      /* ปรับความสูงตามเนื้อหา */
+}
+
+
+.Header-logo {
+  height: 90px;
+  margin-left: -30px;
+  margin-top: -10px;
+}
+
+.menu-header {
+  display: flex;
+  list-style: none;
+  padding: 0;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 60px;
+  margin-right: 65px;
+  margin-top: -10px;
+}
+
+
+
+.menu-header li a:hover {
+  color: #978408;
+  border-bottom: 2px solid #978408;
+}
+
+
+.link-button {
+  background: none;
+  border: none;
+  padding: 0;
+  margin: 0;
+  font-size: 16px;
+  color: #004a93;
+  cursor: pointer;
+  text-align: left;
+  text-decoration: none;
+  border-bottom: 1px solid transparent; /* ซ่อนเส้นล่าง */
+  transition: border-color 0.2s ease, color 0.2s ease;
+}
+
+.link-button:hover {
+  color: #978408;
+  border-bottom: 1px solid #978408; /* แสดงเส้นเดียว */
+}
+
+
+/* Contact Info */
+
+.contact-column {
+    align-items: center;
+    margin-top: -35px;
+  }
+
+.contact-header {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  white-space: nowrap;
+  gap: 4px; /* ปรับจาก 8px ให้แน่นขึ้นเล็กน้อย */
+  margin-top: -5; /* ลบ margin-top ที่อาจทำให้เหลื่อม */
+  margin-right: 10px;
+}
+
+.tel-header {
+  display: flex;
+  align-items: center;
+  color: #004A93;
+  gap: 10px;
+  margin-top: 10px; /* เอา margin-top ออก เพื่อให้จัดเท่ากัน */
+}
+.tel-num {
+  margin: 0;
+  padding: 0;
+}
+
+.phone-icon{
+  color: #004A93;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .header-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .menu-column {
+    justify-content: center;
+    margin: 10px 0;
+  }
+
+  .contact-column {
+    align-items: center;
+    margin-top: -10px;
+  }
+}

@@ -1,0 +1,101 @@
+.socialSidebar {
+  position: fixed;
+  top: 25%;
+  left: 0;
+  transform: translateY(-70%);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  z-index: 9;
+
+  ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+
+    li {
+      margin-bottom: 10px;
+      position: relative;
+
+      a {
+        display: flex;
+        align-items: center;
+        text-decoration: none;
+        color: inherit;
+        
+        background-color: #fff;
+        border-radius: 0 30px 30px 0;
+        
+        transition: transform 1s ease, background-color 1s ease, width 1s ease,
+          padding-right 1s ease;
+        width: 55px; /* Initial width */
+        height: 55px;
+        overflow: hidden;
+        justify-content: flex-end;
+        padding-right: 12px; /* Space for the icon */
+
+        &:hover {
+          background-color: #C5E6FF;
+          width: 160px; /* Width on hover */
+          padding-right: 0; /* Remove padding when hover */
+
+          .iconWrapper {
+            transform: rotate(360deg); /* Rotate 360 degrees */
+          }
+
+          .icon {
+            background-color: #004A93;
+            color: #004A93;
+          }
+        }
+
+        span {
+          font-family: Arial, Helvetica, sans-serif;
+          font-weight: bold;
+          color: #004A93;
+          white-space: nowrap;
+          margin-right: 5px;
+          opacity: 0;
+          transition: opacity 0.2s ease; /* Smooth transition for opacity */
+        }
+
+        &:hover span {
+          opacity: 1;
+        }
+      }
+
+      .iconWrapper {
+        width: 50px;
+        height: 50px;
+        border-radius: 50%;
+        background-color: transparent;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        transition: transform 1s ease; /* Smooth transition */
+      }
+
+      .icon {
+        width: 35px;
+        height: 35px;
+        border-radius: 50%;
+        background-color: #ffffff !important;
+        color: #004A93;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        transition: background-color 0.3s ease; /* Smooth transition for background-color */
+        box-shadow: 0 1px 2px 0 #868686,
+          0 1px 1px -2px #868686,
+          0 1px 0.5px 0 #868686;
+      }
+    }
+  }
+}
+
+/* Media query for mobile devices */
+@media (max-width: 768px) {
+  .socialSidebar {
+    display: none;
+  }
+}

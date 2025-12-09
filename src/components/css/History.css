@@ -1,0 +1,45 @@
+.page-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh; /* ให้ความสูงเต็มหน้าจอ */
+  align-items: center; /* จัดกลางแนวนอน */
+  justify-content: center; /* จัดกลางแนวตั้ง */
+  padding: 20px; /* เพิ่มระยะขอบเพื่อไม่ติดขอบจอ */
+}
+
+.image-History {
+  width: 550px;
+  /* ไม่ต้องกำหนด margin: auto แล้ว เพราะ parent ใช้ flex และจัดกึ่งกลาง */
+  /* เพิ่มถ้าต้องการให้เนื้อหาภายในจัดตามต้องการ */
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* จัด content ภายในให้อยู่กึ่งกลางแนวนอน */
+  margin-top: -10px;
+}
+
+.image-HH{
+    box-shadow: 0 5px 15px rgba(78, 78, 78, 0.2);
+}
+
+.button-History {
+  text-align: center;
+  margin-top: 40px;
+  margin-bottom: 60px;
+}
+
+.btn-History {
+  background-color: #BEBEBE;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  box-shadow: 0 5px 10px rgba(78, 78, 78, 0.2);
+}
+
+.btn-History:hover {
+  background-color: #005a9e;
+  transform: scale(1.05);
+}

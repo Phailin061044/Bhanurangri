@@ -1,0 +1,28 @@
+.banner-wrapper {
+  position: relative;
+}
+
+.bn-container {
+  position: relative;
+  z-index: 1;
+}
+
+/* ✅ รูป Banner */
+.back-banner {
+  width: 100%;
+  max-width: 1500px;
+  height: auto;
+  border-radius: 10px;
+  display: block;
+  margin: 20px auto 0 auto;
+  object-fit: cover;
+}
+
+/* ✅ Container คุมขอบให้ตรงกับ header/footer */
+.banner-inner {
+  max-width: 1440px;
+  padding: 0 20px;
+  margin: 0 auto;
+  position: relative;
+}
+

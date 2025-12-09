@@ -1,0 +1,114 @@
+.New-Container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.news-content {
+  display: flex;
+  align-items: flex-start; /* ให้ข้อความอยู่ระดับเดียวกับรูป */
+  gap: 16px; /* ระยะห่างระหว่างรูปกับข้อความ */
+}
+
+.news-img {
+  width: 200px;
+  height: auto;
+  object-fit: cover;
+  border-radius: 4px;
+  flex-shrink: 0; /* ไม่ให้รูปหด */
+}
+
+.news-text {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #333;
+  flex: 1;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;           /* สำคัญ! เพื่อให้ขึ้นแถวใหม่เมื่อเกิน */
+  justify-content: center;   /* จัดให้อยู่ตรงกลางแถว */
+  gap: 16px;                 /* ช่องว่างระหว่างกล่อง */
+}
+.box3 {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px; /* ระยะห่างระหว่างกล่อง */
+  width: 1490px;
+  max-width: 1800px; /* กำหนดความกว้างสูงสุดของแถว */
+  padding: 12px;
+  box-sizing: border-box;
+}
+
+.news-box {
+  width: calc(50% - 8px);    /* แสดง 2 กล่องต่อแถว และเว้นระยะ */
+  border: 1px solid #ccc;
+  padding: 16px;
+  box-sizing: border-box;
+  border-radius: 8px;
+  background: #f9f9f9;
+}
+
+.columns8 {
+  width: 100%;
+  max-width: 1200px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  justify-content: center; /* กล่องอยู่ตรงกลาง */
+  margin: 0 auto;
+}
+
+
+.button-news {
+  text-align: center;
+  margin-top: 20px;
+}
+
+
+.img-new1 {
+  text-align: center;
+  margin-top: 15px;
+}
+
+/*bt-news*/
+.button-news {
+  text-align: center;
+  margin-top: 50px;
+}
+
+.btn-news {
+  background-color: #005a9e;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  box-shadow: 0 5px 10px rgba(78, 78, 78, 0.2);
+}
+
+.btn-news:hover {
+  background-color: #005a9e;
+  transform: scale(1.05);
+}
+
+
+.btn-News {
+  background-color: #BEBEBE;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  box-shadow: 0 5px 10px rgba(78, 78, 78, 0.2);
+}
+
+.btn-News:hover {
+  background-color: #005a9e;
+  transform: scale(1.05);
+}

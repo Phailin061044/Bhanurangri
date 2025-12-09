@@ -1,0 +1,240 @@
+/* กำหนด max-width และ padding ของ container หลัก */
+.main-container {
+  background-color: #fff;
+  max-width: 1490px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/*****************************************************/ 
+
+.container-columns,
+.container-columns2,
+.container-columns3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  padding: 20px;
+}
+
+/*************************************************************/
+
+.new-box {
+  margin-top: -15px;
+}
+
+/********************************/
+
+.box2 {
+  width: 250px;
+  height: 340px;
+  border-radius: 10px;
+  padding: 20px;
+  background-color: #ffffff;
+  box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  margin: 10px auto;
+  position: relative;
+  left: -10px;
+}
+
+/*****************************************************/
+
+.activity-container1,
+.activity-container2 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+  padding: 20px;
+}
+
+.activity-container1 {
+  margin-top: -20px;
+  margin-bottom: 10px;
+}
+
+.activity-container2 {
+  margin-top: -65px;
+}
+
+@media (max-width: 768px) {
+  .activity-container1,
+  .activity-container2 {
+    grid-template-columns: 1fr;
+  }
+}
+
+/**********************************************************/
+
+.hover {
+  transition: color 0.3s ease, text-decoration 0.3s ease;
+}
+
+.hover:hover {
+  color: #978408;
+  text-decoration: underline;
+}
+
+/**********************************************************/
+/* ✅ columns1 (รูปและรายละเอียด) */
+
+.columns1 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 20px;
+}
+
+
+/* กล่องรูปบุคคล */
+.person-photo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+  margin-top: -60px;
+  max-width: 230px;
+}
+
+.im-person {
+  width: 100%;
+  max-width: 230px;
+}
+
+
+/* แคปชัน */
+.person-caption {
+  background: linear-gradient(to right, #d7eeff, #a4d8ff);
+  padding: 10px 20px;
+  border-radius: 10px;
+  margin-top: -5px;
+  width: 100%;
+  text-align: center;
+}
+
+.person-caption p {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.6;
+}
+
+.person-name {
+  font-weight: bold;
+  color: #003366;
+}
+
+/**********************************************************/
+
+.columns5 {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 5px;
+  padding: 10px;
+}
+
+/**********************************************************/
+
+.agency-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-top: -40px;
+}
+
+.agency-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #fff;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  border-radius: 10px;
+  padding: 10px;
+  text-decoration: none;
+  color: #333;
+  transition: 0.3s;
+}
+
+.agency-card img {
+  width: 80px;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+.agency-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}
+
+.agency-label {
+  margin-top: 12px;
+  font-size: 12px;
+  text-align: center;
+  font-weight: 500;
+}
+
+/**********************************************************/
+
+@media (max-width: 767px) {
+  .container-columns {
+    grid-template-columns: 1fr;
+  }
+
+  .columns1 {
+    padding: 10px;
+  }
+
+  .im-person {
+    max-width: 150px;
+  }
+
+  .person-caption {
+    width: 100%;
+  }
+}
+
+-----------------------------------------------------------
+.titleName {
+  display: flex;
+  align-items: center; /* จัด logo กับ title ให้อยู่แนวกลาง */
+  gap: 10px; /* ระยะห่าง logo กับชื่อ */
+  margin-bottom: 15px;
+}
+
+.logo-icon {
+  width: 40px;
+  height: auto;
+}
+
+.announce-icon {
+  display: flex;
+  align-items: center; /* Icon + ข้อความอยู่บรรทัดเดียว */
+  gap: 10px;
+}
+
+.section {
+  display: flex;
+  flex-direction: column; /* ให้แต่ละ PDF อยู่บรรทัดใหม่ */
+  gap: 10px;
+}
+.pdf-icon {
+  color: grey;
+  font-size: 1.2rem; /* ปรับขนาดให้ใกล้เคียงข้อความ */
+  flex-shrink: 0; /* ไม่ย่อเมื่อพื้นที่น้อย */
+}
+
+.pdf-link {
+  text-decoration: none;
+  color: inherit;
+}
+
+.pdf-link:hover {
+  color: #978408;                    /* เปลี่ยนสีข้อความเวลา hover */
+}
+
+.text-announce {
+  line-height: 1.4; /* ปรับให้ข้อความไม่สูงเกินไป */
+}
